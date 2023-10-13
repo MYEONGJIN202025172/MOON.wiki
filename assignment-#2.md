@@ -29,5 +29,7 @@
 
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/f1b8fcc8-bc55-4502-a94d-658b8cf7d4b3)
 
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/17fbd401-390f-4b38-90cf-b71105a602f5)
 
+SGG_NM 과 주소가 동일한 필드명이므로 조인하면 다음과 같다.
 
