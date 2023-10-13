@@ -9,8 +9,8 @@
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/8e9a10be-90ab-479b-b689-a3a8ac0c6943)
 
 
-속성 테이블 확인 결과 폰트가 깨짐. 
-레이어에서 우클릭 후 속성창 확인 - 데이터 인코딩 란에서 UTF-8을 EUC-KR로 변경 - 이후 속성 테이블 값을 정상적으로 확인 가능
+속성 테이블 확인 결과 폰트가 깨지는 것을 확인하고
+레이어에서 우클릭 후 속성창 확인 - 데이터 인코딩 란에서 UTF-8을 EUC-KR로 변경 - 이후 속성 테이블 값을 정상적으로 확인하였습니다.
 
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/f3bb7140-ec0d-48a1-b9e9-7b2429b16402)
 
@@ -30,12 +30,28 @@
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/66e3ab68-595a-4493-af3b-d44703cc017d)
 
 
-SGG_NM 과 시군구가 동일한 필드명이므로 조인하면 다음과 같다.
-위 레이어 shp 파일 속성 조인 클릭 후 + 기호로 들어간다.
+SGG_NM 과 시군구가 동일한 필드명이므로 조인하면 다음과 같습니다.
+위 레이어 shp 파일 속성 조인 클릭 후 + 기호로 들어갑니다.
 
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/109557e1-1076-4369-bf9a-f69e7bb9abed)
  
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/532581fe-d98a-482d-a665-eb4916228684)
+
+조인이 되면 위와 같은 결과가 나온다.
+
+3. 지오레퍼런싱
+대구 지도 구글 검색, 이미지 파일을 복사하여 지오레퍼런서에서 레스터 파일 불러오기를 합니다. 이미지 파일 위에 gcp를 찍으며 지오레퍼런싱을 합니다.
+결과는 다음과 같습니다.
+
+
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/cd1215a4-2ab9-4221-bdb7-b2118636b572)
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/9d860886-9cd1-48c2-bae4-802671bdc8e8)
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/e15b3427-4da2-4fd0-9227-1a29d8d1133a)
+
+
 
 
 
