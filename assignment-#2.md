@@ -12,8 +12,19 @@
 
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/26575c89-e4ba-45f5-b672-998ce625bf8b)
 
-레이어에서 우클릭하여 속성창을 열고 데이터 인코딩 변경 EUC-KR 이후 속성 테이블 결과
+속성 테이블 확인 결과 폰트가 깨짐. 
+레이어에서 우클릭 후 속성창 확인 - 데이터 인코딩 란에서 UTF-8을 EUC-KR로 변경 - 이후 속성 테이블 값을 정상적으로 확인 가능
 
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/1dd5e948-22a2-44f8-a30e-c6a9392a9447)
+
+2. csv 파일 또는 엑셀 파일 다운
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/e16f13d2-6f09-4ca7-b1a3-f99496be9749)
+
+공공데이터포털에서 부산광역시 동래구 가로등 현황 다운 후 속성 테이블 확인
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/a455d512-ddba-454b-8a17-4055a298b109)
+
+
 
 
