@@ -22,14 +22,20 @@
 
 2. csv 파일 또는 엑셀 파일 다운
 
-![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/866ae443-76a9-42b6-a2c5-91090152dfd3)
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/835f3778-127f-48cb-a286-81185e550ab5)
 
 
-공공데이터포털에서 대구 청소년 보호 기관 현황 다운 후 속성 테이블 확인
+공공데이터포털에서 대구광역시_남구_차상위계층현황_20230731 다운 후 속성 테이블 확인
 
-![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/f1b8fcc8-bc55-4502-a94d-658b8cf7d4b3)
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/66e3ab68-595a-4493-af3b-d44703cc017d)
 
-![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/17fbd401-390f-4b38-90cf-b71105a602f5)
 
-SGG_NM 과 주소가 동일한 필드명이므로 조인하면 다음과 같다.
+SGG_NM 과 시군구가 동일한 필드명이므로 조인하면 다음과 같다.
+위 레이어 shp 파일 속성 조인 클릭 후 + 기호로 들어간다.
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/109557e1-1076-4369-bf9a-f69e7bb9abed)
+ 
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/532581fe-d98a-482d-a665-eb4916228684)
+
+
 
