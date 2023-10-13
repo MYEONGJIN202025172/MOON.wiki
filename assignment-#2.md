@@ -14,6 +14,11 @@
 
 ![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/f3bb7140-ec0d-48a1-b9e9-7b2429b16402)
 
+결과
+
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/63e4351a-c47f-4672-bbc4-d8153fe645d8)
+
+
 
 2. csv 파일 또는 엑셀 파일 다운
 
@@ -22,9 +27,7 @@
 
 공공데이터포털에서 대구 청소년 보호 기관 현황 다운 후 속성 테이블 확인
 
-![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/a455d512-ddba-454b-8a17-4055a298b109)
+![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/f1b8fcc8-bc55-4502-a94d-658b8cf7d4b3)
 
-
-![image](https://github.com/MYEONGJIN202025172/MOON/assets/144020906/b530774e-161d-4ab6-8894-79c9dc2d2fc9)
 
 
